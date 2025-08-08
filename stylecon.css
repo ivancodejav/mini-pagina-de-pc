@@ -1,0 +1,55 @@
+body {
+ 
+  background-color: rgb(32, 139, 172);
+
+}
+
+.contactos {
+  background: linear-gradient(to right, rgb(94, 243, 248), rgb(27, 162, 185));
+  position: fixed;
+  width: 1000px;
+  height: 500px;
+  top: 200px;
+  left: 500px;
+  color: rgb(52, 19, 196);
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 2rem;
+}
+
+.datos {
+  display: flex;
+  justify-content: center;     /* centra horizontalmente */
+  align-items: center;         /* centra verticalmente */
+  gap: 40px;                   /* espacio entre columnas */
+  margin-top: 50px;
+  transition: transform 0.4s ease;
+}
+
+.columna {
+  background-color: #e7e0e0;
+  color: black;
+  border-radius: 10px;
+  padding: 20px;
+  width: 240x;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease;
+}
+
+.columna i {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: rgb(156, 4, 4);
+}
+
+.datos :hover{
+
+ transform: scale(1.15);
+
+
+}

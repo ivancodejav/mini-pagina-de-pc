@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda de Procesadores</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="stylepro.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR PRINCIPAL -->
+  <nav class="navbar">
+    <div class="logo-con-texto">
+      <img src="recursos/computadora (1).png" alt="logo" />
+    </div>
+
+    <div class="busqueda">
+      <input type="text" placeholder="Buscar productos..." />
+    </div>
+  </nav>
+
+  <!-- SEGUNDA BARRA DE NAVEGACIÓN -->
+  <nav class="nav2">
+    <ul>
+      <li><a href="index.html#carrusel"><i class="fa-solid fa-tag"></i> Ofertas</a></li>
+      <li><a href="contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+    </ul>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </nav>
+
+  <!-- MENÚ DESPLEGABLE -->
+  <div class="menu-desplegable" id="menu-desplegable">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="procesadores.html">Procesadores</a></li>
+      <li><a href="#motherboards">Placas Madre</a></li>
+      <li><a href="#gpu">Placas de Video</a></li>
+      <li><a href="#ram">Memoria RAM</a></li>
+      <li><a href="#almacenamiento">Almacenamiento</a></li>
+      <li><a href="#fuentes">Fuentes</a></li>
+      <li><a href="#gabinetes">Gabinetes</a></li>
+      <li><a href="#perifericos">Periféricos</a></li>
+    </ul>
+  </div>
+
+ 
+   <section class="tienda">
+  <h2>Procesadores</h2>
+
+  <div class="grid-tienda" id="product-container">
+    <!-- Aquí JS inyecta los productos -->
+  </div>
+
+  <div class="paginacion">
+    <a onclick="changePage(1)" class="active">1</a>
+    <a onclick="changePage(2)">2</a>
+  </div>
+</section>
+
+
+  </section>
+
+
+
+
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+  <script src="proc.js"></script>
+</body>
+</html>
