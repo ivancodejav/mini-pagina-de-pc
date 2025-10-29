@@ -3,47 +3,53 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
-  <link rel="stylesheet" href="secciones.css">
 
   <title>Tienda PC</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="secciones.css" />
+
+  <!-- Iconos Font Awesome -->
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
 </head>
+
+
+
 <body>
+  <!-- NAV PRINCIPAL -->
+  <nav class="navbar">
+    <div class="logo-con-texto">
+      <img src="recursos/computadora (1).png" alt="Logo Tienda PC" />
+    </div>
 
- <nav class="navbar">
-  <div class="logo-con-texto">
-    <img src="recursos/computadora (1).png" alt="logo" />
+    <div class="busqueda">
+      <input type="text" placeholder="Buscar productos..." />
+    </div>
+  </nav>
 
+  <!-- NAV SECUNDARIO -->
+  <nav class="nav2">
+    <ul>
+      <li><a href="#ofertas"><i class="fa-solid fa-tag"></i> Ofertas</a></li>
+      <li><a href="#" id="link-ubicacion"><i class="fa-solid fa-location-dot"></i> Ubicación</a></li>
+      <li><a href="contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+    </ul>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </nav>
 
-  </div>
-  
-  <div class="busqueda">
-    <input type="text" placeholder="Buscar productos..." />
-  </div>
+  <!-- HERO / BANNER -->
+  <header class="hero">
+    <img src="recursos/banner.avif" alt="Productos destacados" />
+  </header>
 
- 
-</nav>
-
-
-<nav class="nav2">
-  <ul>
-    <li><a href="#ofertas"><i class="fa-solid fa-tag"></i> Ofertas</a></li>
- <li><a href="#" id="link-ubicacion"><i class="fa-solid fa-location-dot"></i> Ubicación</a></li>
-    <li><a href="contacto.html" id=""><i class="fa-solid fa-envelope"></i> Contacto</a></li>
-  </ul>
-   <div class="menu-toggle" id="menu-toggle">☰</div>
-</nav>
-
-
-<header class="hero">
-  <img src="recursos/banner.avif" alt="Productos destacados" />
-</header>
-
-
+  <!-- MENÚ DESPLEGABLE -->
   <div class="menu-desplegable" id="menu-desplegable">
     <ul>
-        <li><a href="index.html">inicio</a></li>
+      <li><a href="index.html">Inicio</a></li>
       <li><a href="procesadores.html">Procesadores</a></li>
       <li><a href="#motherboards">Placas Madre</a></li>
       <li><a href="#gpu">Placas de Video</a></li>
@@ -55,261 +61,174 @@
     </ul>
   </div>
 
-
-
-  <!-- mostrador -->
-
-<section class="categorias">
-  <div class="categoria">
-    <img src="recursos/pc.webp" alt="Equipos Armados" />
-    <p>Equipos Armados</p>
-  </div>
-  <div class="categoria">
-    <img src="recursos/not.jpg" alt="Notebooks" />
-    <p>Notebooks</p>
-  </div>
-  <div class="categoria">
-    <img src="recursos/ps.jpg" alt="Consolas" />
-    <p>Consolas</p>
-  </div>
-  <div class="categoria">
-    <img src="recursos/m2.webp" alt="Monitores" />
-    <p>Monitores</p>
-  </div>
-  <div class="categoria">
-    <img src="recursos/aurtios.webp" alt="Periféricos" />
-    <p>Periféricos</p>
-  </div>
-</section>
-
-
-
- <!-- secciones de 5 articulos -->
-
-
-<section class="mas-vendidos">
-  <h2>Top 5 Más Vendidos</h2>
-  <div class="productos-grid">
-
-    <div class="producto">
-      <img src="recursos/maus.jpg" alt="Producto 1">
-      <p class="despro">Mouse Gamer Logitech G203 RGB Lightsync 8000dpi 6 Botones programables - Negro</p>
-      <p class="precio">US$50</p>
+  <!-- CATEGORÍAS -->
+  <section class="categorias">
+    <div class="categoria">
+      <img src="recursos/pc.webp" alt="Equipos Armados" />
+      <p>Equipos Armados</p>
     </div>
-    <div class="producto">
-      <img src="recursos/teclado.webp" alt="Producto 2">
-      <p class="despro">MONSGEEK FUN60 Ultra Teclado Mecánico para Juegos Interruptor Magnético CNC Aluminio Tri-modo 61 teclas 8K RT0.01 ARGB Baja Latencia Teclados Gaming Personalizados - Negro</p>
-   <p class="precio">US$70</p>
+    <div class="categoria">
+      <img src="recursos/not.jpg" alt="Notebooks" />
+      <p>Notebooks</p>
     </div>
-
-    <div class="producto">
-      <img src="recursos/monitor.png" alt="Producto 3">
-      <p class="despro">Monitor Gamer MSI Optix 23.6" FHD Curvo / 144 Hz / 1 ms / G24C</p>
-       <p class="precio"> US$300</p>
+    <div class="categoria">
+      <img src="recursos/ps.jpg" alt="Consolas" />
+      <p>Consolas</p>
     </div>
-    <div class="producto">
-      <img src="recursos/pros.webp" alt="Producto 4">
-      <p class="despro">Procesador Amd Ryzen 5 8600g Am5 Con Graficos Radeon</p>
-      <p class="precio">US$200</p>
-
-
+    <div class="categoria">
+      <img src="recursos/m2.webp" alt="Monitores" />
+      <p>Monitores</p>
     </div>
-    <div class="producto">
-      <img src="recursos/rtx.jpg" alt="Producto 5">
-      <p class="despro">Tarjeta Gráfica – MSI GeForce RTX 4090 GAMING TRIO 24G</p>
-      <p class="precio">US$2000</p>
+    <div class="categoria">
+      <img src="recursos/aurtios.webp" alt="Periféricos" />
+      <p>Periféricos</p>
     </div>
-  </div>
-</section>
+  </section>
 
+  <!-- TOP 5 MÁS VENDIDOS -->
+  <section class="mas-vendidos">
+    <h2>Top 5 Más Vendidos</h2>
+    <div class="productos-grid">
+      <div class="producto">
+        <img src="recursos/maus.jpg" alt="Mouse Gamer Logitech G203" />
+        <p class="despro">Mouse Gamer Logitech G203 RGB Lightsync 8000dpi 6 Botones programables - Negro</p>
+        <p class="precio">US$50</p>
+      </div>
 
-<header class="ban2">
-  <img src="recursos/BANNER-PAGOS-NUEVO-1536x188.jpg" alt="" />
-</header>
+      <div class="producto">
+        <img src="recursos/teclado.webp" alt="Teclado Mecánico MONSGEEK FUN60" />
+        <p class="despro">MONSGEEK FUN60 Ultra Teclado Mecánico para Juegos Interruptor Magnético CNC Aluminio Tri-modo 61 teclas 8K RT0.01 ARGB</p>
+        <p class="precio">US$70</p>
+      </div>
 
+      <div class="producto">
+        <img src="recursos/monitor.png" alt="Monitor Gamer MSI Optix" />
+        <p class="despro">Monitor Gamer MSI Optix 23.6" FHD Curvo / 144 Hz / 1 ms / G24C</p>
+        <p class="precio">US$300</p>
+      </div>
 
+      <div class="producto">
+        <img src="recursos/pros.webp" alt="Procesador Ryzen 5 8600g" />
+        <p class="despro">Procesador Amd Ryzen 5 8600g AM5 con Gráficos Radeon</p>
+        <p class="precio">US$200</p>
+      </div>
 
-
-
-
-
-
-
-
-
-
-<section  id="ofertas">
-
-<div class="ofertas-box">
-  <h2>Ofertas</h2>
-
-  <div class="ofertasdiv">
-
-    <div class="productoof">
-      <img src="descuentos/ofer1.jpg" alt="">
-      <p class="despro">pc 15 9MF-E2LA583SH Core i5 / RTX 4050</p>
-      <p class="preciodes">US$1,450.03</p>
-      <p class="precio">US$1,390.00</p>
+      <div class="producto">
+        <img src="recursos/rtx.jpg" alt="MSI GeForce RTX 4090" />
+        <p class="despro">Tarjeta Gráfica – MSI GeForce RTX 4090 GAMING TRIO 24G</p>
+        <p class="precio">US$2000</p>
+      </div>
     </div>
+  </section>
 
-    <div class="productoof">
-      <img src="descuentos/ofer2.jpg" alt="">
-      <p class="despro">pc con rtx 3060 i5 y 16gb ram</p>
-      <p class="preciodes">US$700.04</p>
-      <p class="precio">US$625.00</p>
+  <!-- BANNER DE PAGOS -->
+  <header class="ban2">
+    <img src="recursos/BANNER-PAGOS-NUEVO-1536x188.jpg" alt="Métodos de pago" />
+  </header>
+
+  <!-- OFERTAS -->
+  <section id="ofertas">
+    <div class="ofertas-box">
+      <h2>Ofertas</h2>
+      <div class="ofertasdiv">
+        <div class="productoof">
+          <img src="descuentos/ofer1.jpg" alt="Oferta 1">
+          <p class="despro">PC i5 / RTX 4050</p>
+          <p class="preciodes">US$1,450.03</p>
+          <p class="precio">US$1,390.00</p>
+        </div>
+
+        <div class="productoof">
+          <img src="descuentos/ofer2.jpg" alt="Oferta 2">
+          <p class="despro">PC con RTX 3060 / i5 / 16GB RAM</p>
+          <p class="preciodes">US$700.04</p>
+          <p class="precio">US$625.00</p>
+        </div>
+
+        <div class="productoof">
+          <img src="descuentos/ofer3.jpg" alt="Oferta 3">
+          <p class="despro">PC Gamer Core i5 / 512GB SSD</p>
+          <p class="preciodes">US$639.98</p>
+          <p class="precio">US$590.00</p>
+        </div>
+
+        <div class="productoof">
+          <img src="descuentos/ofer4.webp" alt="Oferta 4">
+          <p class="despro">PC i3 / Gráficos integrados / 8GB RAM</p>
+          <p class="preciodes">US$424.99</p>
+          <p class="precio">US$400.00</p>
+        </div>
+
+        <div class="productoof">
+          <img src="descuentos/ofer5.jpg" alt="Oferta 5">
+          <p class="despro">MSI Gamer Ultra Potente</p>
+          <p class="preciodes">US$449.98</p>
+          <p class="precio">US$349.99</p>
+        </div>
+
+        <div class="productoof">
+          <img src="descuentos/ofer6.webp" alt="Oferta 6">
+          <p class="despro">PC Gama Alta RTX 2060 / i5 / 16GB RAM</p>
+          <p class="preciodes">US$414.98</p>
+          <p class="precio">US$319.99</p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="productoof">
-      <img src="descuentos/ofer3.jpg" alt="">
-      <p class="despro">pc Gamer Core i5/512GB SSD</p>
-      <p class="preciodes">US$639.98</p>
-      <p class="precio">US$590.00</p>
+  <!-- CARRUSEL -->
+  <section id="carrusel" class="carrusel">
+    <button id="prev">&#10094;</button>
+    <img id="imagen-carrusel" src="descuentos/ofer1.jpg" alt="Oferta en carrusel" />
+    <button id="next">&#10095;</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="#">Sobre nosotros</a></li>
+          <li><a href="#">Envíos</a></li>
+          <li><a href="#">Políticas de garantía</a></li>
+          <li><a href="#">Trabaja con nosotros</a></li>
+          <li><a href="#">Privacidad</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h2>Impuestos</h2>
+        <p>Todos los precios están expresados en dólares americanos e incluyen impuestos.</p>
+      </div>
+
+      <div class="footer-section">
+        <h2>Imágenes</h2>
+        <p>Las imágenes de los productos son meramente ilustrativas. Para detalles específicos, por favor contáctenos.</p>
+      </div>
     </div>
+  </footer>
 
-    <div class="productoof">
-      <img src="descuentos/ofer4.webp" alt="">
-      <p class="despro">pc i3 co graficos integrados y 8gb ram ddr4</p>
-      <p class="preciodes">US$424.99</p>
-      <p class="precio">US$400.00</p>
-    </div>
+  <!--  UBICACIÓN -->
+  <div id="ubicacion-seccion" class="ubicacion-modal">
+    <div class="ubicacion-contenido">
+      <span id="cerrar-ubicacion" class="cerrar">&times;</span>
+      <h2>Ubicación</h2>
+      <p>Ubicación falsa</p>
 
-    <div class="productoof">
-      <img src="descuentos/ofer5.jpg" alt="">
-      <p class="despro">msi gamer ultra potente</p>
-      <p class="preciodes">US$449.98</p>
-      <p class="precio">US$349.99</p>
-    </div>
-
-    <div class="productoof">
-      <img src="descuentos/ofer6.webp" alt="">
-      <p class="despro">pc gama alta rtx 2060 i5 y 16 gb ram</p>
-      <p class="preciodes">US$414.98</p>
-      <p class="precio">US$319.99</p>
-    </div>
-
-  </div>
-</div>
-
-
-</section>
-
-
-<section id="carrusel" class="carrusel">
-  <button id="prev">&#10094;</button>
-  <img id="imagen-carrusel" src="descuentos/ofer1.jpg" alt="Oferta" />
-  <button id="next">&#10095;</button>
-</section>
-
-
-</section>
-
-<footer>
-  <div class="footer-container">
-    <div class="footer-section">
-      <h2>EMPRESA</h2>
-      <ul>
-        <li><a href="">Sobre nosotros</a></li>
-        <li><a href="">Envíos</a></li>
-        <li><a href="">Políticas de garantía</a></li>
-        <li><a href="">Trabaja con nosotros</a></li>
-        <li><a href="">Privacidad</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-section">
-      <h2>Impuestos</h2>
-      <p>Todos los precios están expresados en dólares americanos e incluyen impuestos.</p>
-    </div>
-
-    <div class="footer-section">
-      <h2>Imágenes</h2>
-      <p>Las imágenes de los productos son meramente ilustrativas, si desea conocer detalles específicos de un producto por favor póngase en contacto con nosotros.</p>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d26262.048851321928!2d-56.624650692944144!3d-34.63560317290753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2suy!4v1752773015023!5m2!1ses-419!2suy"
+        width="90%"
+        height="300"
+        style="border:0; border-radius:10px;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
     </div>
   </div>
-</footer>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Sección flotante de Ubicación -->
-<div id="ubicacion-seccion" class="ubicacion-modal">
-  <div class="ubicacion-contenido">
-    <span id="cerrar-ubicacion" class="cerrar">&times;</span>
-    <h2>Ubicación</h2>
-    <p>ubicacion falsa</p>
-
-  <iframe
-      src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d26262.048851321928!2d-56.624650692944144!3d-34.63560317290753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2suy!4v1752773015023!5m2!1ses-419!2suy"
-      width="90%"
-      height="300"
-      style="border:0; border-radius: 10px;"
-      allowfullscreen=""
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <!-- SCRIPT -->
   <script src="script.js"></script>
 </body>
 </html>

@@ -1,28 +1,16 @@
 
-window.addEventListener('scroll', function () {
-  
+// SCROLL NAVBAR SECUNDARIO
+
 const nav2 = document.querySelector('.nav2');
-if (window.scrollY > 50) {
-  
-nav2.style.top= '0';
-
-  } else {
-    nav2.style.top = '100px';
-  }
-
-}
-)
-
-  const nav2 = document.querySelector('.nav2');
-  const menus = document.querySelector('.menu-desplegable');
-  const navbarHeight = 100;
-  const nav2Height = 60;
-
-  
-
-
+const menus = document.querySelector('.menu-desplegable');
+const navbarHeight = 100;
+const nav2Height = 60;
 
 window.addEventListener('scroll', () => {
+  // Mostrar nav2 pegado al top después de scroll
+  nav2.style.top = window.scrollY > 50 ? '0' : '100px';
+
+  // Ajuste de menú desplegable
   if (window.scrollY >= navbarHeight) {
     menus.style.top = `${nav2Height}px`;
     menus.style.height = `calc(100% - ${nav2Height}px)`;
@@ -32,76 +20,50 @@ window.addEventListener('scroll', () => {
   }
 });
 
-
-
+// TOGGLE MENU DESPLEGABLE
 
 const toggleBtn = document.getElementById("menu-toggle");
-const menu = document.getElementById("menu-desplegable");
 toggleBtn.addEventListener('click', () => {
-menu.classList.toggle("activo")
-
-
-
+  menus.classList.toggle("activo");
 });
 
+// CARRUSEL DE IMÁGENES
 
-
-
-
-
-
-// lista bde rutas de imagenes
-const imagenes =  [
+const imagenes = [
   "descuentos/ofer1.jpg",
   "descuentos/ofer2.jpg",
   "descuentos/ofer3.jpg",
   "descuentos/ofer4.webp",
   "descuentos/ofer5.jpg",
   "descuentos/ofer6.webp"
-
 ];
 
+const imgCarrusel = document.getElementById("imagen-carrusel");
+let indice = 0;
 
-const img = document.getElementById("imagen-carrusel"); 
-
-img.src = imagenes[0];
-let indice = 0 ; 
-const next = document.getElementById("next");
-
-function mostrar(index) {
-  
-img.src = imagenes[index];
-
+function mostrarImagen(index) {
+  imgCarrusel.src = imagenes[index];
 }
 
-next.addEventListener("click", () =>  {
-
-indice = (indice + 1) % imagenes.length;
-mostrar(indice);
-
+// Botones siguiente / anterior
+document.getElementById("next").addEventListener("click", () => {
+  indice = (indice + 1) % imagenes.length;
+  mostrarImagen(indice);
 });
 
-
-const prev = document.getElementById("prev");
-
-
-prev.addEventListener("click", () => {
-
-indice = (indice - 1 + imagenes.length) % imagenes.length;
-mostrar(indice);
-
-
+document.getElementById("prev").addEventListener("click", () => {
+  indice = (indice - 1 + imagenes.length) % imagenes.length;
+  mostrarImagen(indice);
 });
 
-setInterval (() => {
-indice = (indice + 1) % imagenes.length;
-mostrar(indice);
-},3000);
+// Cambio automático cada 3 segundos
+setInterval(() => {
+  indice = (indice + 1) % imagenes.length;
+  mostrarImagen(indice);
+}, 3000);
 
 
-
-
-
+// MODAL UBICACIÓN
 
 document.addEventListener("DOMContentLoaded", () => {
   const ubicacionLink = document.getElementById("link-ubicacion");
@@ -112,10 +74,13 @@ document.addEventListener("DOMContentLoaded", () => {
     ubicacionLink.addEventListener("click", (e) => {
       e.preventDefault();
       ubicacionSeccion.style.display = "block";
+      ubicacionSeccion.style.opacity = 0;
+      setTimeout(() => (ubicacionSeccion.style.opacity = 1), 10); // efecto fade
     });
 
     cerrarUbicacion.addEventListener("click", () => {
-      ubicacionSeccion.style.display = "none";
+      ubicacionSeccion.style.opacity = 0;
+      setTimeout(() => (ubicacionSeccion.style.display = "none"), 300);
     });
   }
 });

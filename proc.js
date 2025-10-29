@@ -37,7 +37,7 @@ const products = [
     { name: "Intel i7 13700K", price: 450, img: "https://via.placeholder.com/200" }
 ];
 
-const productsPerPage = 16;
+const productsPerPage = 20;
 let currentPage = 1;
 
 function displayProducts(page) {

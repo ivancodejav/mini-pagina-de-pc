@@ -1,24 +1,28 @@
+/* ==== CONTACTOS MODERNO ==== */
 body {
- 
-  background-color: rgb(32, 139, 172);
-
+  background-color: #1a1a1d; /* fondo oscuro */
+  font-family: "Poppins", sans-serif;
+  color: #f4f4f4;
 }
 
 .contactos {
-  background: linear-gradient(to right, rgb(94, 243, 248), rgb(27, 162, 185));
+  background: linear-gradient(to right, #2b2b30, #3a2b4b); /* degradado gris oscuro-violeta */
   position: fixed;
   width: 1000px;
   height: 500px;
   top: 200px;
   left: 500px;
-  color: rgb(52, 19, 196);
+  color: #f4f4f4;
   text-align: center;
   padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.4);
 }
 
 h2 {
   margin-top: 20px;
   font-size: 2rem;
+  color: #9a8cff;
 }
 
 .datos {
@@ -31,25 +35,27 @@ h2 {
 }
 
 .columna {
-  background-color: #e7e0e0;
-  color: black;
+  background-color: #2b2b30; /* bloque oscuro */
+  color: #f4f4f4;
   border-radius: 10px;
   padding: 20px;
-  width: 240x;
+  width: 240px;
   text-align: center;
-  box-shadow: 0 0 10px rgba(0,0,0,0.3);
-  transition: transform 0.4s ease;
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .columna i {
   font-size: 2.5rem;
   margin-bottom: 10px;
-  color: rgb(156, 4, 4);
+  color: #9a8cff; /* iconos violeta */
 }
 
-.datos :hover{
+.datos:hover {
+  transform: scale(1.02);
+}
 
- transform: scale(1.15);
-
-
+.columna:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 12px rgba(108, 99, 255, 0.6);
 }
